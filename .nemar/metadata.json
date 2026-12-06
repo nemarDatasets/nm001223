@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jun Ma": {},
+    "Michiel M. Spapé": {},
+    "Keith M. Davis III": {},
+    "Tuukka Ruotsalo": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2611.10781",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001223",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001223",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "14.89 GB (92 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEGFaceSem is an EEG benchmark for semantic visual modeling, pairing recordings with generative latents. It contains raw 34-channel BrainVision EEG from 30 healthy participants performing a rapid serial visual presentation (RSVP) face classification task across 8 semantic categories (female, male, blond, dark-haired, smiling, non-smiling, old, young). This deposit is a signal-identical BIDS conversion of the raw recordings from the original release.",
+  "methods_description": "Raw EEG was recorded at 1000 Hz with a BrainProducts QuickAmp USB amplifier using 32 Ag/AgCl 10-20 electrodes plus HEOG and VEOG channels. Participants viewed RSVP streams of face images in a semantic classification paradigm. The recordings were converted to BIDS with MNE-BIDS without filtering, downsampling, or changes to signal values, and recording dates were removed for de-identification.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "rapid serial visual presentation"
+    },
+    {
+      "term": "semantic decoding"
+    },
+    {
+      "term": "generative latents"
+    },
+    {
+      "term": "benchmark"
+    }
+  ],
+  "source_hash": "e8bca5a0861bf39a32468843a5217a4b2e61410440300c52192485479ff8ed00"
+}
