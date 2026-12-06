@@ -1,0 +1,34 @@
+{
+  "Name": "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Jun Ma",
+    "Michiel M. Spapé",
+    "Keith M. Davis III",
+    "Tuukka Ruotsalo"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b",
+      "Version": "7b23c54e2dcfd96982418ec5621830deeb15659b"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Informed consent was obtained from all participants in accordance with the ethical principles for medical research involving human subjects outlined in the Declaration of Helsinki. Participants were compensated for their time with vouchers for local cinema. The study was approved by the ethical committee of the University of Helsinki. (doi:10.48550/arXiv.2611.10781, Section 3.1)"
+  ],
+  "ReferencesAndLinks": [
+    "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b",
+    "https://doi.org/10.48550/arXiv.2611.10781"
+  ],
+  "HowToAcknowledge": "Please cite the original EEGFaceSem release and arXiv:2611.10781 listed in SourceDatasets and ReferencesAndLinks."
+}

@@ -1,0 +1,58 @@
+{
+  "Stimulus/S201": {
+    "description": "Target face stimulus onset matching the active semantic task category (per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S202": {
+    "description": "Non-target face stimulus onset (200 < code < 205, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S203": {
+    "description": "Non-target face stimulus onset (200 < code < 205, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S204": {
+    "description": "Non-target face stimulus onset (200 < code < 205, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S223": {
+    "description": "Task block cue/category marker for male target face attribute (1000+223, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S224": {
+    "description": "Task block cue/category marker for female target face attribute (1000+224, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S225": {
+    "description": "Task block cue/category marker for old target face attribute (1000+225, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S226": {
+    "description": "Task block cue/category marker for young target face attribute (1000+226, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S227": {
+    "description": "Task block cue/category marker for smiling target face attribute (1000+227, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S228": {
+    "description": "Task block cue/category marker for non-smiling target face attribute (1000+228, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S229": {
+    "description": "Task block cue/category marker for blond-hair target face attribute (1000+229, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S230": {
+    "description": "Task block cue/category marker for dark-haired target face attribute (1000+230, per EEGFaceSem/preprocess.py)",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S231": {
+    "description": "Neighbor/pre-stimulus marker excluded from main stimulus onsets in EEGFaceSem/preprocess.py",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  },
+  "Stimulus/S232": {
+    "description": "Neighbor/pre-stimulus marker excluded from main stimulus onsets in EEGFaceSem/preprocess.py",
+    "source": "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b EEGFaceSem/preprocess.py"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "TaskName": "faceclassification",
+  "Manufacturer": "BrainProducts",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3599.783,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "QuickAmp USB",
+  "TaskDescription": "Rapid serial visual presentation (RSVP) of synthetic face images across 8 semantic attribute blocks (32 blocks x 70 images per participant)."
+}
