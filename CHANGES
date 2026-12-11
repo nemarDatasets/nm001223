@@ -1,2 +1,6 @@
+1.0.1 2026-12-11
+  - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
+  - Version set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-11
   - Initial clean BIDS release (CC-BY-4.0) converted from raw BrainVision EEG recordings (data/raw/01..30.vhdr).

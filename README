@@ -14,7 +14,7 @@ Task label `faceclassification` reflects the rapid serial visual presentation (R
 
 ## Citation and contact
 
-Jun Ma, Michiel M. Spapé, Keith M. Davis III, Tuukka Ruotsalo. "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling". https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b (doi:10.48550/arXiv.2611.10781). This deposit is a signal-identical BIDS conversion of the raw EEG files in that release.
+Jun Ma, Michiel M. Spapé, Keith M. Davis III, Tuukka Ruotsalo. "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling". https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b (doi:10.48550/arXiv.2611.10781). This deposit is a lossless BIDS conversion of the raw EEG files in that release.
 
 References
 ----------
