@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling",
-  "description": "EEGFaceSem is a raw EEG benchmark of 30 healthy participants performing a rapid serial visual presentation (RSVP) face semantic classification task across eight semantic categories (female, male, blond, dark-haired, smiling, non-smiling, old, young). The dataset pairs EEG recordings with generative latents for semantic visual modeling. This deposit is a signal-identical BIDS conversion of the raw BrainVision recordings from the original release.",
-  "methods_description": "EEG was recorded at 1000 Hz with a BrainProducts QuickAmp USB amplifier using 32 Ag/AgCl 10-20 scalp channels plus HEOG and VEOG. Participants viewed face images in an RSVP paradigm spanning 8 semantic categories. Raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling.",
+  "description": "EEGFaceSem is a raw EEG benchmark of 30 healthy participants performing a rapid serial visual presentation (RSVP) face semantic classification task across 8 semantic categories (female, male, blond, dark-haired, smiling, non-smiling, old, young). Recordings were made at 1000 Hz with 32 EEG channels plus HEOG and VEOG, and total about 32.6 hours. The dataset is designed for semantic visual modeling and is paired with generative latents in the original release. This deposit is a lossless BIDS conversion of the raw BrainVision recordings.",
+  "methods_description": "EEG was recorded with a BrainProducts QuickAmp USB amplifier at 1000 Hz from 32 Ag/AgCl electrodes placed according to the 10-20 system, plus HEOG and VEOG channels. Participants viewed face stimuli in an RSVP paradigm covering 8 semantic categories. The raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling, and acquisition dates were removed for de-identification.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,16 +20,16 @@
       "term": "face perception"
     },
     {
-      "term": "semantic decoding"
+      "term": "semantic classification"
     },
     {
       "term": "rapid serial visual presentation"
     },
     {
-      "term": "generative models"
+      "term": "generative latents"
     },
     {
-      "term": "brain-computer interface"
+      "term": "benchmark"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "12665a4bcf05345e43c8812177f0347a45dfcefc374b542baeea0b3a2b6f0add"
+  "source_hash": "13884ee7eba508473d7e0d1250cbb2c3e765c8108cfb8bf1fcc6a426fcef1802"
 }
