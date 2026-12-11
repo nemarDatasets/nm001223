@@ -24,7 +24,7 @@
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "Informed consent was obtained from all participants in accordance with the ethical principles for medical research involving human subjects outlined in the Declaration of Helsinki. Participants were compensated for their time with vouchers for local cinema. The study was approved by the ethical committee of the University of Helsinki. (doi:10.48550/arXiv.2611.10781, Section 3.1)"
+    "Informed consent was obtained from all participants in accordance with the ethical principles for medical research involving human subjects outlined in the Declaration of Helsinki. Participants were compensated for their time with vouchers for local cinema. The study was approved by the ethical committee of the University of Helsinki."
   ],
   "ReferencesAndLinks": [
     "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b",
