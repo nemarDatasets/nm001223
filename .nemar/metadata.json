@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling",
-  "description": "EEGFaceSem is a raw EEG benchmark of 30 healthy participants performing a rapid serial visual presentation (RSVP) face semantic classification task across 8 semantic categories (female, male, blond, dark-haired, smiling, non-smiling, old, young). Recordings were made at 1000 Hz with 32 EEG channels plus HEOG and VEOG, and total about 32.6 hours. The dataset is designed for semantic visual modeling and is paired with generative latents in the original release. This deposit is a lossless BIDS conversion of the raw BrainVision recordings.",
-  "methods_description": "EEG was recorded with a BrainProducts QuickAmp USB amplifier at 1000 Hz from 32 Ag/AgCl electrodes placed according to the 10-20 system, plus HEOG and VEOG channels. Participants viewed face stimuli in an RSVP paradigm covering 8 semantic categories. The raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling, and acquisition dates were removed for de-identification.",
+  "description": "EEGFaceSem is a BIDS-formatted EEG dataset from 30 healthy participants who viewed faces in a rapid serial visual presentation paradigm. The faces varied across eight semantic categories: female, male, blond, dark-haired, smiling, non-smiling, old, and young. The benchmark pairs the recordings with generative latents for semantic visual modeling. This deposit is a lossless BIDS conversion of the raw BrainVision recordings.",
+  "methods_description": "EEG was recorded at 1000 Hz with a BrainProducts QuickAmp USB amplifier. The montage had 32 Ag/AgCl 10-20 scalp channels plus HEOG and VEOG. Participants performed a rapid serial visual presentation face semantic classification task. Raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,15 @@
       "term": "rapid serial visual presentation"
     },
     {
+      "term": "visual decoding"
+    },
+    {
       "term": "generative latents"
     },
     {
-      "term": "benchmark"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -76,5 +81,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "13884ee7eba508473d7e0d1250cbb2c3e765c8108cfb8bf1fcc6a426fcef1802"
+  "source_hash": "ae2bfe44d978b20961ced1258ef842413d3413faff2b6f2e2ef9f7bed750ec3a"
 }
