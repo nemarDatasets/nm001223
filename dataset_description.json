@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "Authors": [
     "Jun Ma",
-    "Michiel M. Spapé",
+    "Michiel M. Spap\u00e9",
     "Keith M. Davis III",
     "Tuukka Ruotsalo"
   ],
@@ -22,7 +22,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Informed consent was obtained from all participants in accordance with the ethical principles for medical research involving human subjects outlined in the Declaration of Helsinki. Participants were compensated for their time with vouchers for local cinema. The study was approved by the ethical committee of the University of Helsinki."
   ],
