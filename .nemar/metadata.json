@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling",
-  "description": "EEGFaceSem is a BIDS-formatted EEG dataset from 30 healthy participants who viewed faces in a rapid serial visual presentation paradigm. The faces varied across eight semantic categories: female, male, blond, dark-haired, smiling, non-smiling, old, and young. The benchmark pairs the recordings with generative latents for semantic visual modeling. This deposit is a lossless BIDS conversion of the raw BrainVision recordings.",
-  "methods_description": "EEG was recorded at 1000 Hz with a BrainProducts QuickAmp USB amplifier. The montage had 32 Ag/AgCl 10-20 scalp channels plus HEOG and VEOG. Participants performed a rapid serial visual presentation face semantic classification task. Raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling.",
+  "description": "EEGFaceSem is a raw EEG dataset from 30 healthy volunteers who viewed faces in a rapid serial visual presentation (RSVP) paradigm. The task was semantic classification across eight face categories (female, male, blond, dark-haired, smiling, non-smiling, old, young). The recordings were made to serve as a benchmark for semantic visual modeling with paired generative latents. This deposit is a lossless BIDS conversion of the original BrainVision recordings.",
+  "methods_description": "EEG was recorded with a BrainProducts QuickAmp USB amplifier at 1000 Hz from 32 Ag/AgCl 10-20 scalp channels plus HEOG and VEOG. Participants performed an RSVP face semantic classification task. Raw BrainVision files were converted to BIDS with MNE-BIDS without filtering or resampling, and recording dates were removed for de-identification.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,15 +26,10 @@
       "term": "rapid serial visual presentation"
     },
     {
-      "term": "visual decoding"
+      "term": "benchmark"
     },
     {
-      "term": "generative latents"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "generative models"
     }
   ],
   "related_identifiers": [
@@ -79,7 +74,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "ae2bfe44d978b20961ced1258ef842413d3413faff2b6f2e2ef9f7bed750ec3a"
+  "source_hash": "322c7621e9d813c85c6fb5dc910c457a77f5479c6d1ad7953b4ae15cb72c9f2a"
 }
