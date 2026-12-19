@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "Authors": [
     "Jun Ma",
-    "Michiel M. Spap\u00e9",
+    "Michiel M. Spapé",
     "Keith M. Davis III",
     "Tuukka Ruotsalo"
   ],
@@ -30,5 +30,6 @@
     "https://huggingface.co/datasets/yefllower/EEGFaceSem/tree/7b23c54e2dcfd96982418ec5621830deeb15659b",
     "https://doi.org/10.48550/arXiv.2611.10781"
   ],
-  "HowToAcknowledge": "Please cite the original EEGFaceSem release and arXiv:2611.10781 listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original EEGFaceSem release and arXiv:2611.10781 listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001223"
 }
